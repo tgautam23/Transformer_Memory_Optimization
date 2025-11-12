@@ -1,0 +1,15 @@
+[project]
+name = "llm-memory-techniques-hw"
+version = "0.1.0"
+description = "Hands-on CPU lab for FlashAttention (tiling+online softmax), MQA/GQA, and activation checkpointing"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "torch>=2.2",
+  "numpy",
+  "psutil",
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
